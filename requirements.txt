@@ -1,0 +1,6 @@
+numpy
+scipy
+moderngl
+opencv-python
+Pillow
+edge-tts

@@ -1,0 +1,8 @@
+cache/
+out/
+__pycache__/
+*.wav
+*.mp3
+*.mp4
+voz/
+voz_edge/
